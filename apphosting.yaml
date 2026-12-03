@@ -69,6 +69,11 @@ env:
     availability:
       - BUILD
       - RUNTIME
+  - variable: BETTER_AUTH_URL
+    value: https://app.gdgsydney.com
+    availability:
+      - BUILD
+      - RUNTIME
 
   # Event settings (whether each form is open and until when, ticket on-sale date, the
   # Humanitix link, the lowest price) moved to the `events` collection in stage 4a

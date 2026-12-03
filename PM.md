@@ -145,6 +145,7 @@ The active work is the Post-2026 Plan below.
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID` | Google Analytics 4 |
 | `APP_ORIGIN` | `https://app.gdgsydney.com`. Turns on the old-host redirect. Needs BUILD availability (redirects are fixed at build) |
 | `NEXT_PUBLIC_SITE_URL` | Canonical URL for metadata, sitemap and email links. `https://app.gdgsydney.com` in production |
+| `BETTER_AUTH_URL` | Authentication base URL. Set to the Cloudflare-assigned HTTPS origin; local development can use `http://localhost:3000`. Until Better Auth is enabled, speaker sign-in links fall back to `NEXT_PUBLIC_SITE_URL`. Must be an origin without a path |
 | `GDG_SITE_ORIGINS` | Optional, comma-separated CORS origins. Default: gdgsydney.com, www, and `http://localhost:4321` |
 | `DEV_OPEN_FLOWS` | `next dev` only: `true` opens every flow the current DevFest has enabled, since local dev reads production's Firestore. Ignored in production |
 

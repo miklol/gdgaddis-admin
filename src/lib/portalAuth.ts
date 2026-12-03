@@ -4,6 +4,7 @@ import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { Timestamp } from 'firebase-admin/firestore';
 import { Resend } from 'resend';
+import { getAuthBaseUrl } from '@/lib/authBaseUrl';
 import { adminDb } from '@/lib/firebase-admin';
 import { buildPortalSignInEmail, PORTAL_SIGN_IN_SUBJECT } from '@/lib/portalSignInEmail';
 
@@ -52,7 +53,7 @@ export function normalisePortalEmail(email: string): string {
 }
 
 function siteUrl(): string {
-  return (process.env.NEXT_PUBLIC_SITE_URL || 'https://app.gdgsydney.com').replace(/\/$/, '');
+  return getAuthBaseUrl();
 }
 
 // The portal's sign-in page, for links in emails. Not a sign-in link itself: those last 30
